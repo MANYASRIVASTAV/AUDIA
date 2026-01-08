@@ -1,0 +1,64 @@
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AUDIA — Accessible Interview Companion</title>
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="AUDIA.CSS">
+<script src="AUDIA.JS"></script>
+</head>
+<body>
+<header class="site-header" role="banner">
+<div class="container header-inner">
+<div class="brand">
+<h1>AUDIA</h1>
+<p class="tag">Hear & be heard — accessible interviews for everyone</p>
+</div>
+<nav class="actions" aria-label="Primary actions">
+<button id="login-btn" class="btn small">Login</button>
+<button id="signup-btn" class="btn small">Signup</button>
+<button id="toggle-contrast" aria-pressed="false" class="btn small">High contrast</button>
+<button id="increase-font" class="btn small">A+</button>
+<button id="decrease-font" class="btn small">A-</button>
+<button id="read-page" class="btn small">Read page</button>
+</nav>
+</div>
+</header>
+
+
+<main class="container" role="main">
+<section class="hero card">
+<div class="hero-content">
+<h2>Real-time captions • PDF transcripts • Screen-reader tools</h2>
+<p>AUDIA converts voice to captions during calls and interviews and packages the same context into a downloadable PDF. Built for people who are deaf, hard-of-hearing, blind, or slow writers.</p>
+<div class="cta-row">
+<button id="start-rec" class="btn primary">Start Live Captions</button>
+<button id="stop-rec" class="btn outline" disabled>Stop</button>
+<button id="download-pdf" class="btn">Download Transcript (PDF)</button>
+</div>
+</div>
+</section>
+
+
+<section class="card grid">
+<h3>Features</h3>
+<div class="feature"><h4>Live captions</h4><p>Instant captions using browser speech recognition.</p></div>
+<div class="feature"><h4>Downloadable transcripts</h4><p>Export the same captured context as a clean PDF.</p></div>
+<div class="feature"><h4>Screen-reader & keyboard-first mode</h4><p>Text-to-speech, font controls, and ARIA support.</p></div>
+<div class="feature"><h4>Meeting Calendar</h4><p>Schedule and manage accessible interviews with built-in calendar.</p></div>
+<div class="feature"><h4>User Accounts</h4><p>Signup/Login to save meeting transcripts and preferences securely.</p></div>
+</section>
+
+
+<section class="card captions">
+<h3>Live Captions</h3>
+<div id="captions" class="captions-area">Press "Start Live Captions" to begin — captions will appear here.</div>
+</section>
+
+
+<section class="card" id="calendar-section">
+<h3>Meeting Calendar</h3>
+</html>
